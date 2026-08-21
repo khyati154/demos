@@ -1,31 +1,47 @@
-import json
-from textwrap import dedent
+import platform
+import sys
+import warnings
+
 import outlines
 from outlines.types import Regex
 from transformers import AutoTokenizer
-import warnings
 
+from constants import DEVICE, MLX_MODEL_NAME, TRANSFORMERS_MODEL_NAME
 from fn import build_regex_from_functions
 from prompt import generate_prompt
 
 
-class SmolMind:
-    def __init__(self, functions):
-        import mlx_lm
+def mlx_is_supported():
+    return sys.platform == "darwin" and platform.machine() == "arm64"
 
+
+class SmolMind:
+    def __init__(self, functions, use_mlx=None):
         self.functions = functions
         self.fn_regex = build_regex_from_functions(functions)
 
-        # model_name = "HuggingFaceTB/SmolLM2-135M-Instruct-Q8-mlx"
-        model_name = "HuggingFaceTB/SmolLM2-1.7B-Instruct-Q8-mlx"
+        if use_mlx is None:
+            use_mlx = mlx_is_supported()
+        self.model_name = MLX_MODEL_NAME if use_mlx else TRANSFORMERS_MODEL_NAME
+        self.tokenizer = AutoTokenizer.from_pretrained(self.model_name)
 
         # ---- INITIALIZE OUTLINES MODEL ---- #
-        mlx_model = mlx_lm.load(model_name)
-        self.model = outlines.from_mlxlm(*mlx_model)
+        self.model = self._load_mlx() if use_mlx else self._load_transformers()
         self.generator = outlines.Generator(self.model, Regex(self.fn_regex))
         # ---- INITIALIZE OUTLINES MODEL ---- #
 
-        self.tokenizer = AutoTokenizer.from_pretrained(model_name)
+    def _load_mlx(self):
+        import mlx_lm
+
+        return outlines.from_mlxlm(*mlx_lm.load(self.model_name))
+
+    def _load_transformers(self):
+        from transformers import AutoModelForCausalLM
+
+        model = AutoModelForCausalLM.from_pretrained(
+            self.model_name, device_map=DEVICE
+        )
+        return outlines.from_transformers(model, self.tokenizer)
 
     def get_function_call(self, user_prompt):
         with warnings.catch_warnings():

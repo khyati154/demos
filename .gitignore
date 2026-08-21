@@ -1,4 +1,5 @@
-*/__pycache__/
+__pycache__/
+.venv/
 lore-generator/milvusdemo.db
 lore-generator/.env
 lore-generator/slides_files/
