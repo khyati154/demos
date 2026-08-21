@@ -1,52 +1,61 @@
-# David Peter
+# Alfonso Lopez
 
-TODO your target job title, e.g. Senior Backend Engineer
+Senior Java Backend Engineer
 
-Email: davidpeter19901020@gmail.com | Phone: TODO +1 555 123 4567 | Location: TODO City, Country | GitHub: https://github.com/khyati154 | LinkedIn: TODO https://www.linkedin.com/in/your-handle
+Email: Up08311@outlook.com | Phone: +1 (818) 863-6098 | Location: Austin, TX | GitHub: https://github.com/tsbaby1326
 
 ## Summary
 
-TODO one-line identity (e.g. "Backend engineer with six years building payment systems"). TODO your single most impressive, quantified achievement. TODO the kind of role or problem you want next.
+Senior engineer specializing in Java backend development, with five years building enterprise microservices and REST APIs for AI and logistics platforms. Recently architected high-throughput production microservices and led backend optimization on latency and resource efficiency. Seeking a senior Java backend role.
 
 ## Skills
 
-- **Languages:** TODO Python, TODO SQL
-- **Frameworks & tools:** TODO FastAPI, TODO PostgreSQL, TODO Docker
-- **Practices:** TODO distributed systems, TODO CI/CD, TODO code review
+- **Java:** Java, object-oriented design, microservices, REST API design, unit and integration testing
+- **Backend & architecture:** system design, software architecture, microservices, API integration, performance profiling
+- **Cloud & data:** AWS, Azure, Docker, Kubernetes, PostgreSQL, SQL, MongoDB, caching
+- **Other languages:** Python, C#, C++, TypeScript, JavaScript
+- **Frontend & practices:** React, CI/CD, code review, automated testing, monitoring, mentoring
 
 ## Experience
 
-### TODO your job title - TODO company name
+### Full Stack Engineer - PCS Software
 
-Jan 2023 - Present | TODO City, Country (or Remote)
+May 2025 - Jul 2026 | Houston, TX
 
-- TODO achievement with a number attached (percent, latency, revenue, scale, headcount).
-- TODO a technical problem you solved and the approach you chose.
-- TODO scope beyond writing code (mentoring, on-call, cross-team design, hiring).
+- Architected and deployed enterprise-grade Java microservices supporting high-throughput AI features in production.
+- Led backend optimization work that reduced service latency and improved resource efficiency across the platform.
+- Established code review and CI/CD practices for the backend team and mentored junior engineers on testing discipline.
+- TODO add one number to the optimization bullet above - latency before and after, or requests per second served.
 
-### TODO previous job title - TODO previous company
+### Full Stack Engineer - webAI
 
-Jun 2020 - Dec 2022 | TODO City, Country
+Jun 2024 - Apr 2025 | Austin, TX
 
-- TODO achievement, ideally quantified.
-- TODO achievement showing progression from the role above.
+- Built RESTful backend APIs for AI-driven platforms, with responsive React interfaces on top of them.
+- Integrated cloud storage and database caching to keep the application scalable as load grew.
+- Contributed to backend architecture design, unit testing, and performance profiling.
 
-## Projects
+### Full Stack Developer - webAI
 
-### TODO project name
+Jul 2023 - May 2024 | Austin, TX
 
-TODO https://github.com/you/project
+- Built backend APIs, SQL data models, and cloud services behind carrier, broker, and shipper workflows.
+- Implemented automated tests and monitoring that improved TMS release reliability across multimodal freight operations.
+- Supported production releases and resolved defects across the API, database, and front-end layers.
 
-TODO one line on what it does and who it is for.
+### Full Stack Developer - WP Engine
 
-- TODO the interesting engineering decision or the result (stars, users, benchmark).
+Apr 2021 - Jun 2023 | Austin, TX
 
-Tech: TODO Python, TODO SQLite
+- Built scalable web infrastructure and custom platform components serving high-volume client websites.
+- Maintained core platform services, optimized database queries, and shipped critical security patches.
 
 ## Education
 
-### TODO B.Sc. in Computer Science - TODO university name
+### M.Sc. Information Science, Computer Science - Osaka Institute of Technology
 
-Sep 2016 - Jun 2020 | TODO City, Country
+Apr 2019 - Mar 2021
 
-- TODO delete this line unless you have something worth the space (honours, GPA if strong, thesis, relevant coursework).
+### B.Sc. Information Science, Computer Science - Osaka Institute of Technology
+
+Apr 2015 - Mar 2019
