@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>David Peter — Resume</title>
+<style>
+:root {
+  --accent: #1f4e79;
+  --ink: #1a1a1a;
+  --muted: #555;
+  --rule: #d8d8d8;
+}
+@page { size: 8.5in 11in; margin: 0.5in; }
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto;
+  padding: 0.5in;
+  max-width: 8.5in;
+  font-family: "Charter", "Georgia", "Times New Roman", serif;
+  font-size: 10.5pt;
+  line-height: 1.42;
+  color: var(--ink);
+  background: #fff;
+}
+h1, h2, h3 { margin: 0; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+h1 { font-size: 1.95em; letter-spacing: -0.02em; }
+h2 {
+  font-size: 0.82em;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 0.25em;
+  margin-bottom: 0.7em;
+}
+h3 { font-size: 1.02em; }
+p { margin: 0; }
+a { color: inherit; text-decoration: none; }
+ul { margin: 0.35em 0 0; padding-left: 1.1em; }
+li { margin-bottom: 0.2em; }
+li::marker { color: var(--accent); }
+header { margin-bottom: 1.3em; }
+header .label { margin-top: 0.15em; font-size: 1.05em; color: var(--accent); }
+header .contact {
+  margin-top: 0.5em;
+  font-size: 0.9em;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2em 0.75em;
+}
+header .contact span:not(:last-child)::after { content: "\00b7"; margin-left: 0.75em; }
+section { margin-bottom: 1.15em; }
+.entry { margin-bottom: 0.85em; break-inside: avoid; page-break-inside: avoid; }
+.entry:last-child { margin-bottom: 0; }
+.entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1em; }
+.entry-head .dates {
+  flex: none;
+  font-size: 0.86em;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.entry .org { font-weight: 600; color: var(--accent); }
+.entry .meta { font-size: 0.88em; color: var(--muted); font-style: italic; }
+.entry .tech { margin-top: 0.25em; font-size: 0.88em; color: var(--muted); }
+.skills { display: grid; grid-template-columns: max-content 1fr; gap: 0.3em 0.9em; margin: 0; }
+.skills dt { font-weight: 600; }
+.skills dd { margin: 0; }
+.summary { max-width: 62em; }
+@media print {
+  body { padding: 0; max-width: none; }
+}
+</style>
+</head>
+<body>
+<header>
+<h1>David Peter</h1>
+<p class="label">TODO your target job title, e.g. Senior Backend Engineer</p>
+<p class="contact"><span><a href="mailto:davidpeter19901020@gmail.com">davidpeter19901020@gmail.com</a></span><span>TODO +1 555 123 4567</span><span>TODO City, Country</span><span><a href="https://github.com/khyati154">GitHub: github.com/khyati154</a></span><span>LinkedIn: TODO https://www.linkedin.com/in/your-handle</span></p>
+</header>
+<section>
+<h2>Summary</h2>
+<p class="summary">TODO one-line identity (e.g. &quot;Backend engineer with six years building payment systems&quot;). TODO your single most impressive, quantified achievement. TODO the kind of role or problem you want next.</p>
+</section>
+<section>
+<h2>Skills</h2>
+<dl class="skills"><dt>Languages</dt><dd>TODO Python, TODO SQL</dd><dt>Frameworks &amp; tools</dt><dd>TODO FastAPI, TODO PostgreSQL, TODO Docker</dd><dt>Practices</dt><dd>TODO distributed systems, TODO CI/CD, TODO code review</dd></dl>
+</section>
+<section>
+<h2>Experience</h2>
+<article class="entry">
+<div class="entry-head">
+<h3>TODO your job title <span class="org">TODO company name</span></h3>
+<span class="dates">Jan 2023 – Present</span>
+</div>
+<p class="meta">TODO City, Country (or Remote)</p>
+<ul><li>TODO achievement with a number attached (percent, latency, revenue, scale, headcount).</li><li>TODO a technical problem you solved and the approach you chose.</li><li>TODO scope beyond writing code (mentoring, on-call, cross-team design, hiring).</li></ul>
+</article>
+<article class="entry">
+<div class="entry-head">
+<h3>TODO previous job title <span class="org">TODO previous company</span></h3>
+<span class="dates">Jun 2020 – Dec 2022</span>
+</div>
+<p class="meta">TODO City, Country</p>
+<ul><li>TODO achievement, ideally quantified.</li><li>TODO achievement showing progression from the role above.</li></ul>
+</article>
+</section>
+<section>
+<h2>Projects</h2>
+<article class="entry">
+<div class="entry-head">
+<h3>TODO project name</h3>
+</div>
+<p class="meta">TODO one line on what it does and who it is for.</p>
+<p class="meta">TODO https://github.com/you/project</p>
+<ul><li>TODO the interesting engineering decision or the result (stars, users, benchmark).</li></ul>
+<p class="tech">Tech: TODO Python, TODO SQLite</p>
+</article>
+</section>
+<section>
+<h2>Education</h2>
+<article class="entry">
+<div class="entry-head">
+<h3>TODO B.Sc. in Computer Science <span class="org">TODO university name</span></h3>
+<span class="dates">Sep 2016 – Jun 2020</span>
+</div>
+<p class="meta">TODO City, Country</p>
+<ul><li>TODO delete this line unless you have something worth the space (honours, GPA if strong, thesis, relevant coursework).</li></ul>
+</article>
+</section>
+</body>
+</html>
