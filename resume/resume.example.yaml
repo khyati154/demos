@@ -1,0 +1,96 @@
+# A fictional, fully filled-in resume. Nothing here is real; it exists to show
+# what the output looks like with content of a realistic length, and what the
+# bullets should sound like. Render it with:
+#
+#   python3 build.py --data resume.example.yaml --outdir /tmp/example
+#
+# Notice that every experience bullet names a result and a number, and that no
+# bullet describes a responsibility ("worked on", "was responsible for").
+
+basics:
+  name: Ada Nakamura
+  label: Senior Backend Engineer
+  email: ada@example.com
+  phone: "+1 415 555 0142"
+  location: Berlin, Germany
+  links:
+    - label: GitHub
+      url: https://github.com/example
+    - label: LinkedIn
+      url: https://linkedin.com/in/example
+
+summary: >-
+  Backend engineer with seven years on payments and high-throughput data systems,
+  most recently owning a ledger that settles EUR 40M per month at four nines of
+  availability. Looking for a senior role where correctness under load is the hard part.
+
+skills:
+  - category: Languages
+    items: [Python, Go, SQL, TypeScript]
+  - category: Infrastructure
+    items: [PostgreSQL, Kafka, Redis, Kubernetes, Terraform, AWS]
+  - category: Practices
+    items: [distributed systems, event sourcing, observability, incident response, mentoring]
+
+experience:
+  - role: Senior Backend Engineer
+    company: Kestrel Payments
+    location: Berlin, Germany
+    start: 2022-03
+    end: present
+    highlights:
+      - Rebuilt the settlement ledger as an event-sourced service, cutting month-end close from 9 hours to 25 minutes.
+      - Cut p99 authorisation latency from 1.4s to 260ms by batching inventory reads and moving fraud scoring off the request path.
+      - Introduced contract tests across 14 services, dropping incidents caused by breaking API changes from 11 to 1 per year.
+      - Mentored three engineers, two since promoted to senior; owned the on-call rotation after a Kafka partition outage.
+
+  - role: Backend Engineer
+    company: Loamly
+    location: Remote
+    start: 2019-06
+    end: 2022-02
+    highlights:
+      - Designed the multi-tenant data model that scaled the analytics product from 40 to 900 customers with no downtime.
+      - Halved AWS spend (USD 38k to 19k per month) by right-sizing an over-provisioned Kafka cluster.
+      - Shipped the public REST API, which became the integration path for 60% of enterprise accounts within a year.
+
+  - role: Software Engineer
+    company: Tessellate GmbH
+    location: Munich, Germany
+    start: 2017-09
+    end: 2019-05
+    highlights:
+      - Automated an ETL pipeline that replaced 20 hours of weekly manual spreadsheet work for the operations team.
+      - Added integration tests to the billing module, catching a rounding bug that under-charged EUR 4k per month.
+
+projects:
+  - name: pgqueue
+    url: https://github.com/example/pgqueue
+    description: A minimal job queue that uses PostgreSQL SKIP LOCKED instead of a separate broker.
+    tech: [Python, PostgreSQL]
+    highlights:
+      - 1.4k stars; adopted by several teams that wanted queue semantics without operating Redis or RabbitMQ.
+
+education:
+  - degree: M.Sc. in Computer Science
+    institution: Technical University of Munich
+    location: Munich, Germany
+    start: 2015-10
+    end: 2017-08
+    details:
+      - Thesis on consistency trade-offs in geo-replicated key-value stores.
+
+certifications:
+  - name: Certified Kubernetes Administrator
+    issuer: CNCF
+    date: 2023-05
+
+extras:
+  - heading: Languages
+    items:
+      - English (fluent), German (C1), Japanese (conversational)
+
+layout:
+  page: a4
+  font_size_pt: 10
+  accent_color: "#1f4e79"

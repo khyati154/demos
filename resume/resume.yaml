@@ -1,0 +1,106 @@
+# Your resume content lives here. Edit this file only; the Markdown, HTML and PDF
+# outputs are generated from it by `python3 build.py`.
+#
+# Anything starting with TODO is a placeholder. Run `python3 build.py --strict`
+# to fail the build while placeholders remain.
+#
+# Every section is optional: delete a section (or leave it empty) and it is
+# skipped in the output. Order of entries is preserved, so list the most recent
+# and most relevant items first.
+
+basics:
+  name: David Peter
+  # The headline under your name. Keep it to the role you are applying for.
+  label: TODO your target job title, e.g. Senior Backend Engineer
+  email: davidpeter19901020@gmail.com
+  phone: TODO +1 555 123 4567
+  location: TODO City, Country
+  links:
+    - label: GitHub
+      url: https://github.com/khyati154
+    - label: LinkedIn
+      url: TODO https://www.linkedin.com/in/your-handle
+    # Add a portfolio, blog or Google Scholar entry here if you have one.
+
+# Two or three sentences, written last. Say what you are, your strongest
+# evidence for it, and what you are looking for. Avoid adjectives you cannot
+# back up with a bullet further down.
+summary: >-
+  TODO one-line identity (e.g. "Backend engineer with six years building
+  payment systems"). TODO your single most impressive, quantified achievement.
+  TODO the kind of role or problem you want next.
+
+# Group skills so a reader can scan them. Drop anything you would not want to be
+# interviewed on, and do not pad the list with tools you used once.
+skills:
+  - category: Languages
+    items: [TODO Python, TODO SQL]
+  - category: Frameworks & tools
+    items: [TODO FastAPI, TODO PostgreSQL, TODO Docker]
+  - category: Practices
+    items: [TODO distributed systems, TODO CI/CD, TODO code review]
+
+# Strongest section for most people. Each highlight should be an outcome, not a
+# duty: what you changed, how you did it, and the number that proves it.
+# Good:  Cut checkout p99 latency from 1.4s to 260ms by batching inventory reads.
+# Weak:  Responsible for improving performance of the checkout service.
+experience:
+  - role: TODO your job title
+    company: TODO company name
+    location: TODO City, Country (or Remote)
+    start: 2023-01
+    end: present
+    highlights:
+      - TODO achievement with a number attached (percent, latency, revenue, scale, headcount).
+      - TODO a technical problem you solved and the approach you chose.
+      - TODO scope beyond writing code (mentoring, on-call, cross-team design, hiring).
+
+  - role: TODO previous job title
+    company: TODO previous company
+    location: TODO City, Country
+    start: 2020-06
+    end: 2022-12
+    highlights:
+      - TODO achievement, ideally quantified.
+      - TODO achievement showing progression from the role above.
+
+# Use this for things you built that are not jobs: open source, side projects,
+# freelance work, competition entries. Especially valuable early in a career.
+projects:
+  - name: TODO project name
+    url: TODO https://github.com/you/project
+    description: TODO one line on what it does and who it is for.
+    tech: [TODO Python, TODO SQLite]
+    highlights:
+      - TODO the interesting engineering decision or the result (stars, users, benchmark).
+
+education:
+  - degree: TODO B.Sc. in Computer Science
+    institution: TODO university name
+    location: TODO City, Country
+    start: 2016-09
+    end: 2020-06
+    details:
+      - TODO delete this line unless you have something worth the space (honours, GPA if strong, thesis, relevant coursework).
+
+certifications:
+  # - name: AWS Certified Solutions Architect – Associate
+  #   issuer: Amazon Web Services
+  #   date: 2025-03
+
+# Optional extras, each rendered as its own section. Delete what you do not need.
+extras:
+  # - heading: Publications
+  #   items:
+  #     - "Title of the paper, Venue, 2025."
+  # - heading: Languages
+  #   items:
+  #     - "English (fluent), German (conversational)"
+
+# Layout knobs for the HTML/PDF output.
+layout:
+  # letter or a4
+  page: letter
+  # Shrink to 10 or 9.5 if you are slightly over one page, grow to 11.5 if short.
+  font_size_pt: 10.5
+  accent_color: "#1f4e79"
