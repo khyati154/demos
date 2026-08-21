@@ -10,18 +10,18 @@ Here's a look at the demo in action:
 
 ## Setting up the environment
 
-Before install the requirements, please be sure to have a Rust compiler installed, otherwise download it from the [official website](https://www.rust-lang.org/tools/install) using:  
+Install the required libraries using:
 
-```bash
-curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-```
-
-Then you can install the required libraries using:
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 ```
+
+The demo runs the model through [MLX](https://github.com/ml-explore/mlx-lm) on Apple
+Silicon and through transformers everywhere else. MLX only publishes wheels for macOS
+on arm64, so `mlx-lm` is installed on those machines only and the backend is picked
+automatically at startup — there is nothing to configure.
 
 ## Running the demo
 
@@ -52,4 +52,7 @@ To add a new function you can edit `functions.json` and follow the pattern you'l
 
 ## Customizing
 
-The `constants.py` file allows you to customize the model, device, and torch tensor type. This demo was created on a Mac so the default device is `mps`. You can swap this out for `cuda` if you'd like.
+The `constants.py` file holds the model used by each backend along with the device
+passed to transformers. It defaults to `SmolLM2-1.7B-Instruct`; swapping both model
+constants for their `135M` equivalents gives you much faster (and much less accurate)
+answers, which is handy when you are running on CPU.

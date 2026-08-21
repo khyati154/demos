@@ -4,7 +4,10 @@ import json
 import threading
 import sys
 import argparse
+from pathlib import Path
 from smol_mind import SmolMind
+
+FUNCTIONS_PATH = Path(__file__).parent / "functions.json"
 
 # Thanks to @torymur for the bunny ascii art!
 bunny_ascii = r"""
@@ -33,12 +36,16 @@ def main():
     args = parser.parse_args()
 
     print("loading SmolMind...")
-    functions = load_functions("./src/functions.json")
+    functions = load_functions(FUNCTIONS_PATH)
     sm = SmolMind(functions)
     print(bunny_ascii)
-    print(f"Welcome to the Bunny B1! What do you need?")
+    print(f"Welcome to the Bunny B1 (powered by {sm.model_name})! What do you need?")
     while True:
-        user_input = input("> ")
+        try:
+            user_input = input("> ")
+        except EOFError:
+            print("Goodbye!")
+            break
         if user_input.lower() in ["exit", "quit"]:
             print("Goodbye!")
             break
