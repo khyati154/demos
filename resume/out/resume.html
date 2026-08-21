@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alfonso Lopez — Resume</title>
+<style>
+:root {
+  --accent: #1f4e79;
+  --ink: #1a1a1a;
+  --muted: #555;
+  --rule: #d8d8d8;
+}
+@page { size: 8.5in 11in; margin: 0.5in; }
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto;
+  padding: 0.5in;
+  max-width: 8.5in;
+  font-family: "Charter", "Georgia", "Times New Roman", serif;
+  font-size: 10.25pt;
+  line-height: 1.42;
+  color: var(--ink);
+  background: #fff;
+}
+h1, h2, h3 { margin: 0; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+h1 { font-size: 1.95em; letter-spacing: -0.02em; }
+h2 {
+  font-size: 0.82em;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 0.25em;
+  margin-bottom: 0.7em;
+}
+h3 { font-size: 1.02em; }
+p { margin: 0; }
+a { color: inherit; text-decoration: none; }
+ul { margin: 0.35em 0 0; padding-left: 1.1em; }
+li { margin-bottom: 0.2em; }
+li::marker { color: var(--accent); }
+header { margin-bottom: 1.3em; }
+header .label { margin-top: 0.15em; font-size: 1.05em; color: var(--accent); }
+header .contact {
+  margin-top: 0.5em;
+  font-size: 0.9em;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2em 0.75em;
+}
+header .contact span:not(:last-child)::after { content: "\00b7"; margin-left: 0.75em; }
+section { margin-bottom: 1.15em; }
+.entry { margin-bottom: 0.85em; break-inside: avoid; page-break-inside: avoid; }
+.entry:last-child { margin-bottom: 0; }
+.entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1em; }
+.entry-head .dates {
+  flex: none;
+  font-size: 0.86em;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.entry .org { font-weight: 600; color: var(--accent); }
+.entry .meta { font-size: 0.88em; color: var(--muted); font-style: italic; }
+.entry .tech { margin-top: 0.25em; font-size: 0.88em; color: var(--muted); }
+.skills { display: grid; grid-template-columns: max-content 1fr; gap: 0.3em 0.9em; margin: 0; }
+.skills dt { font-weight: 600; }
+.skills dd { margin: 0; }
+.summary { max-width: 62em; }
+@media print {
+  body { padding: 0; max-width: none; }
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Alfonso Lopez</h1>
+<p class="label">Senior Java Backend Engineer</p>
+<p class="contact"><span><a href="mailto:Up08311@outlook.com">Up08311@outlook.com</a></span><span>+1 (818) 863-6098</span><span>Austin, TX</span><span><a href="https://github.com/tsbaby1326">GitHub: github.com/tsbaby1326</a></span></p>
+</header>
+<section>
+<h2>Summary</h2>
+<p class="summary">Senior engineer specializing in Java backend development, with five years building enterprise microservices and REST APIs for AI and logistics platforms. Recently architected high-throughput production microservices and led backend optimization on latency and resource efficiency. Seeking a senior Java backend role.</p>
+</section>
+<section>
+<h2>Skills</h2>
+<dl class="skills"><dt>Java</dt><dd>Java, object-oriented design, microservices, REST API design, unit and integration testing</dd><dt>Backend &amp; architecture</dt><dd>system design, software architecture, microservices, API integration, performance profiling</dd><dt>Cloud &amp; data</dt><dd>AWS, Azure, Docker, Kubernetes, PostgreSQL, SQL, MongoDB, caching</dd><dt>Other languages</dt><dd>Python, C#, C++, TypeScript, JavaScript</dd><dt>Frontend &amp; practices</dt><dd>React, CI/CD, code review, automated testing, monitoring, mentoring</dd></dl>
+</section>
+<section>
+<h2>Experience</h2>
+<article class="entry">
+<div class="entry-head">
+<h3>Full Stack Engineer <span class="org">PCS Software</span></h3>
+<span class="dates">May 2025 – Jul 2026</span>
+</div>
+<p class="meta">Houston, TX</p>
+<ul><li>Architected and deployed enterprise-grade Java microservices supporting high-throughput AI features in production.</li><li>Led backend optimization work that reduced service latency and improved resource efficiency across the platform.</li><li>Established code review and CI/CD practices for the backend team and mentored junior engineers on testing discipline.</li><li>TODO add one number to the optimization bullet above - latency before and after, or requests per second served.</li></ul>
+</article>
+<article class="entry">
+<div class="entry-head">
+<h3>Full Stack Engineer <span class="org">webAI</span></h3>
+<span class="dates">Jun 2024 – Apr 2025</span>
+</div>
+<p class="meta">Austin, TX</p>
+<ul><li>Built RESTful backend APIs for AI-driven platforms, with responsive React interfaces on top of them.</li><li>Integrated cloud storage and database caching to keep the application scalable as load grew.</li><li>Contributed to backend architecture design, unit testing, and performance profiling.</li></ul>
+</article>
+<article class="entry">
+<div class="entry-head">
+<h3>Full Stack Developer <span class="org">webAI</span></h3>
+<span class="dates">Jul 2023 – May 2024</span>
+</div>
+<p class="meta">Austin, TX</p>
+<ul><li>Built backend APIs, SQL data models, and cloud services behind carrier, broker, and shipper workflows.</li><li>Implemented automated tests and monitoring that improved TMS release reliability across multimodal freight operations.</li><li>Supported production releases and resolved defects across the API, database, and front-end layers.</li></ul>
+</article>
+<article class="entry">
+<div class="entry-head">
+<h3>Full Stack Developer <span class="org">WP Engine</span></h3>
+<span class="dates">Apr 2021 – Jun 2023</span>
+</div>
+<p class="meta">Austin, TX</p>
+<ul><li>Built scalable web infrastructure and custom platform components serving high-volume client websites.</li><li>Maintained core platform services, optimized database queries, and shipped critical security patches.</li></ul>
+</article>
+</section>
+<section>
+<h2>Education</h2>
+<article class="entry">
+<div class="entry-head">
+<h3>M.Sc. Information Science, Computer Science <span class="org">Osaka Institute of Technology</span></h3>
+<span class="dates">Apr 2019 – Mar 2021</span>
+</div>
+</article>
+<article class="entry">
+<div class="entry-head">
+<h3>B.Sc. Information Science, Computer Science <span class="org">Osaka Institute of Technology</span></h3>
+<span class="dates">Apr 2015 – Mar 2019</span>
+</div>
+</article>
+</section>
+</body>
+</html>
