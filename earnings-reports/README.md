@@ -60,7 +60,7 @@ Output is placed in the `csv/` directory.
 
 ## Prerequisites
 
-- Python 3.8+
+- Python 3.8 - 3.11. The pinned `autoawq` build publishes no wheels for 3.12 or newer.
 - Sufficient RAM
 - (Optional) CUDA-capable GPU
 
