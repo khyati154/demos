@@ -1,0 +1,2 @@
+# The repository root ignores *.html; the generated resume is meant to be committed.
+!out/*.html
